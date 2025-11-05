@@ -1,0 +1,13 @@
+# Dify AI 模型配置示例
+# 请将 YOUR_API_TOKEN 替换为您的实际 token
+
+curl -X POST 'https://udify.app/api/chat-messages' \
+  -H 'Authorization: Bearer YOUR_API_TOKEN' \
+  -H 'Content-Type: application/json' \
+  --data-raw '{
+    "inputs": {},
+    "query": "{{query}}",
+    "response_mode": "streaming",
+    "user": "default",
+    "auto_generate_name": true
+  }'

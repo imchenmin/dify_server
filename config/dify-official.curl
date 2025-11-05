@@ -1,0 +1,13 @@
+# Dify 官方 API 配置示例
+# 适用于 dify.ai 官方服务
+
+curl -X POST 'https://api.dify.ai/v1/chat-messages' \
+  -H 'Authorization: Bearer app-YOUR_DIFY_APP_ID' \
+  -H 'Content-Type: application/json' \
+  --data-raw '{
+    "inputs": {},
+    "query": "{{query}}",
+    "response_mode": "streaming",
+    "user": "api-user",
+    "auto_generate_name": false
+  }'
